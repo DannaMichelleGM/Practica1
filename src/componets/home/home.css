@@ -1,0 +1,74 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #fdfdfd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding: 40px;
+}
+
+/* ===== TABLA ===== */
+table {
+  border-collapse: collapse;
+  width: 80%;
+  max-width: 700px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th {
+  background: #a3d8f4; /* azul pastel */
+  color: #333;
+  padding: 12px;
+  text-align: center;
+  font-size: 18px;
+}
+
+td {
+  padding: 12px;
+  text-align: center;
+  background: #fef9f9;
+  font-size: 16px;
+}
+
+tr:nth-child(even) td {
+  background: #fce2e2; /* rosa pastel */
+}
+
+tr:nth-child(odd) td {
+  background: #f9f5ff; /* lila pastel */
+}
+
+/* ===== LISTA ===== */
+ul {
+  list-style: none;
+  padding: 0;
+  width: 80%;
+  max-width: 700px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+ul li {
+  padding: 15px 20px;
+  font-size: 16px;
+  border-bottom: 1px solid #eee;
+}
+
+ul li:nth-child(1) {
+  background: #a3d8f4; /* encabezado lista azul pastel */
+  font-weight: bold;
+  font-size: 18px;
+  color: #333;
+}
+
+ul li:nth-child(even) {
+  background: #fce2e2; /* rosa pastel */
+}
+
+ul li:nth-child(odd):not(:first-child) {
+  background: #f9f5ff; /* lila pastel */
+}

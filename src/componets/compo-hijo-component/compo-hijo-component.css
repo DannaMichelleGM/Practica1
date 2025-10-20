@@ -1,0 +1,120 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #fdfdfd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+}
+
+/* Tarjeta */
+.tarjeta {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 700px;
+  text-align: center;
+}
+
+.tarjeta h3 {
+  margin-top: 15px;
+  color: #333;
+}
+
+.cuerpo {
+  margin-bottom: 10px;
+}
+
+.decoracion {
+  text-align: center;
+  color: #f28b82;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+/* Búsqueda */
+.busqueda {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.busqueda input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+
+/* Inputs del formulario */
+.formulario input {
+  display: block;
+  width: 90%;
+  max-width: 400px;
+  margin: 10px auto;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+/* Botones */
+.btn {
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  color: #333;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+/* Colores pastel unificados */
+.btn.pastel { background: #a3d8f4; }     /* azul pastel */
+.btn.update { background: #f9f5ff; }     /* lila pastel */
+.btn.add { background: #caffbf; }        /* verde pastel */
+.btn.toggle { background: #ffd6a5; }     /* naranja pastel */
+.btn.edit { background: #b5ead7; }       /* verde menta pastel */
+.btn.delete { background: #ffb5a7; }     /* rosa pastel */
+
+/* Tabla de usuarios */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.user-table th {
+  background: #a3d8f4;
+  padding: 12px;
+  font-size: 16px;
+  text-align: center;
+}
+
+.user-table td {
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.user-table tr:nth-child(even) td {
+  background: #fce2e2; /* rosa pastel */
+}
+
+.user-table tr:nth-child(odd) td {
+  background: #f9f5ff; /* lila pastel */
+}
+
+.lista-usuarios h3 {
+  margin: 15px 0;
+  color: #333;
+}
+

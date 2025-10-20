@@ -1,0 +1,14 @@
+.tarjeta{
+     display:flex;
+     flex-direction:column;
+     justify-content:space-between;
+     width:900px;
+     border: 1px solid rgb(161, 84, 255);
+     box-shadow: 2px 2px 8px 4px #ff56bed1;
+     border-radius:15px;
+     font-family: sans-serif;
+     
+}
+.cuerpo{
+     padding: 10px;
+    }
